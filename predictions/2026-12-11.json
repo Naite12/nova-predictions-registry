@@ -1,0 +1,245 @@
+[
+  {
+    "emitted_at": "2026-12-11T03:00:27.554Z",
+    "predictions": [
+      {
+        "symbol": "BTC-USD",
+        "signal": "CONSERVER",
+        "price": 46705.17,
+        "confidence": 54,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "ETH-USD",
+        "signal": "CONSERVER",
+        "price": 1446.9,
+        "confidence": 57,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "SOL-USD",
+        "signal": "CONSERVER",
+        "price": 57.88,
+        "confidence": 56,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "BNB-USD",
+        "signal": "CONSERVER",
+        "price": 440.31,
+        "confidence": 53,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "XRP-USD",
+        "signal": "CONSERVER",
+        "price": 0.78,
+        "confidence": 54,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "ADA-USD",
+        "signal": "CONSERVER",
+        "price": 0.12,
+        "confidence": 53,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "AVAX-USD",
+        "signal": "CONSERVER",
+        "price": 5.6,
+        "confidence": 57,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "DOT-USD",
+        "signal": "CONSERVER",
+        "price": 0.53,
+        "confidence": 54,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "LINK-USD",
+        "signal": "CONSERVER",
+        "price": 7.18,
+        "confidence": 53,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "SPY",
+        "signal": "VENDRE",
+        "price": 703.5,
+        "confidence": 91,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "DIA",
+        "signal": "VENDRE",
+        "price": 491.58,
+        "confidence": 91,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "IWM",
+        "signal": "VENDRE",
+        "price": 264.13,
+        "confidence": 91,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "VTI",
+        "signal": "VENDRE",
+        "price": 347.49,
+        "confidence": 91,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "VOO",
+        "signal": "VENDRE",
+        "price": 646.73,
+        "confidence": 91,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "XLF",
+        "signal": "CONSERVER",
+        "price": 54.67,
+        "confidence": 53,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "XLE",
+        "signal": "VENDRE",
+        "price": 61.79,
+        "confidence": 84,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "XLV",
+        "signal": "CONSERVER",
+        "price": 179.64,
+        "confidence": 50,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "AAPL",
+        "signal": "CONSERVER",
+        "price": 341.43,
+        "confidence": 53,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "MSFT",
+        "signal": "CONSERVER",
+        "price": 441.6,
+        "confidence": 53,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "NVDA",
+        "signal": "CONSERVER",
+        "price": 125.57,
+        "confidence": 53,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "GOOGL",
+        "signal": "VENDRE",
+        "price": 271.98,
+        "confidence": 91,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "META",
+        "signal": "CONSERVER",
+        "price": 649.34,
+        "confidence": 51,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "AMZN",
+        "signal": "CONSERVER",
+        "price": 249.89,
+        "confidence": 53,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "TSLA",
+        "signal": "CONSERVER",
+        "price": 347.87,
+        "confidence": 50,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "AMD",
+        "signal": "CONSERVER",
+        "price": 407.45,
+        "confidence": 53,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "NFLX",
+        "signal": "CONSERVER",
+        "price": 59.99,
+        "confidence": 57,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "COIN",
+        "signal": "CONSERVER",
+        "price": 100.59,
+        "confidence": 56,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "JPM",
+        "signal": "CONSERVER",
+        "price": 303.18,
+        "confidence": 56,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "V",
+        "signal": "CONSERVER",
+        "price": 430.51,
+        "confidence": 53,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "MA",
+        "signal": "CONSERVER",
+        "price": 663.34,
+        "confidence": 53,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "DIS",
+        "signal": "CONSERVER",
+        "price": 132.41,
+        "confidence": 53,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "BA",
+        "signal": "CONSERVER",
+        "price": 158.04,
+        "confidence": 56,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "UBER",
+        "signal": "CONSERVER",
+        "price": 60.55,
+        "confidence": 53,
+        "date_fr": "11/12/2026"
+      },
+      {
+        "symbol": "PYPL",
+        "signal": "CONSERVER",
+        "price": 54.56,
+        "confidence": 53,
+        "date_fr": "11/12/2026"
+      }
+    ]
+  }
+]
